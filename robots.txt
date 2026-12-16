@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clickitnow.kio.run/sitemap.xml
